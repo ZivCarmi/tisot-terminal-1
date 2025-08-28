@@ -7,7 +7,7 @@ export const flightQueryKeys = {
   all: ["flights"] as const,
   allFlights: () => [...flightQueryKeys.all, "all"] as const,
   byDate: (date: string) => [...flightQueryKeys.all, "byDate", date] as const,
-  byStatus: (status: Flight["status"]) =>
+  byStatus: (status: Flight["CHRMINE"]) =>
     [...flightQueryKeys.all, "byStatus", status] as const,
   byAirline: (airline: string) =>
     [...flightQueryKeys.all, "byAirline", airline] as const,
@@ -37,7 +37,7 @@ export function useFlightsByDate(date: string) {
 }
 
 // Hook to fetch flights by status
-export function useFlightsByStatus(status: Flight["status"]) {
+export function useFlightsByStatus(status: Flight["CHRMINE"]) {
   return useQuery({
     queryKey: flightQueryKeys.byStatus(status),
     queryFn: () => flightsApi.fetchFlightsByStatus(status),

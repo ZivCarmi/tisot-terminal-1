@@ -27,7 +27,7 @@ export function FlightList({
   activeTab,
   onTabChange,
 }: FlightListProps) {
-  const { t, i18n } = useTranslation();
+  const { i18n } = useTranslation();
 
   // Sort flights by scheduled time (CHSTOL)
   const sortedFlights = [...flights].sort((a, b) => {

@@ -5,7 +5,7 @@ export interface RawFlight {
   CHOPERD: string; // Airline name
   CHSTOL: string; // Scheduled time (ISO)
   CHPTOL: string; // Actual time (ISO)
-  CHAORD: 'A' | 'D'; // Arrival or Departure
+  CHAORD: "A" | "D"; // Arrival or Departure
   CHLOC1: string; // Location code
   CHLOC1D: string; // Location name (EN)
   CHLOC1TH: string; // Location name (HE)
@@ -25,7 +25,7 @@ export interface Flight extends RawFlight {
 
 export interface FlightFilters {
   terminal?: string;
-  status?: Flight['status'];
+  status?: Flight["CHRMINE"];
   airline?: string;
   origin?: string;
   destination?: string;
@@ -48,4 +48,4 @@ export interface FlightStats {
   arrivals: number;
   delayed_flights: number;
   cancelled_flights: number;
-} 
+}
