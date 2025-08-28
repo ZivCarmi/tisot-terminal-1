@@ -36,23 +36,26 @@ src/
 
 ### Prerequisites
 
-- Node.js 16+ 
+- Node.js 16+
 - npm or yarn
 
 ### Installation
 
 1. Clone the repository:
+
 ```bash
 git clone <repository-url>
 cd tisot-terminal-1
 ```
 
 2. Install dependencies:
+
 ```bash
 npm install
 ```
 
 3. Start the development server:
+
 ```bash
 npm run dev
 ```
@@ -68,6 +71,7 @@ npm run build
 ## Data Source
 
 The application fetches flight data from the Israeli government's open data API:
+
 - **CSV Endpoint**: https://data.gov.il/dataset/flydata/resource/e83f763b-b7d7-479e-b172-ae981ddc6de5/download/datafile.csv
 - **Data Source**: https://data.gov.il/dataset/flydata
 - **Update Frequency**: Every 15 minutes
@@ -75,6 +79,7 @@ The application fetches flight data from the Israeli government's open data API:
 ## Features in Detail
 
 ### Flight Information Display
+
 - Flight number and airline
 - Origin and destination
 - Scheduled and actual times
@@ -83,14 +88,13 @@ The application fetches flight data from the Israeli government's open data API:
 - Delay information when applicable
 
 ### Filtering Options
+
 - **All Flights**: Complete Terminal 1 flight list
 - **Departures**: Outbound flights from Terminal 1
 - **Arrivals**: Inbound flights to Terminal 1
 
 ### Statistics Dashboard
-- Total flight count
-- Departure and arrival counts
-- Delayed and cancelled flight counts
+
 - Real-time updates
 
 ## Development
